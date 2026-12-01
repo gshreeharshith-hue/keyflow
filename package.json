@@ -1,0 +1,4 @@
+{"name":"keyflow","productName":"Keyflow","version":"1.0.0","description":"A typing test with ghost racing, streaks, drills and achievements.","author":"Shree Harshith","license":"UNLICENSED","main":"electron/main.js","keyflow":{"appUrl":""},"repository":{"type":"git","url":"https://github.com/gshreeharshith-hue/keyflow.git"},
+"scripts":{"start":"electron .","dist:mac":"electron-builder --mac --publish never","dist:win":"electron-builder --win --publish never"},
+"devDependencies":{"electron":"^33.2.0","electron-builder":"^25.1.8"},
+"build":{"appId":"com.shreeharshith.keyflow","productName":"Keyflow","files":["index.html","config.js","manifest.webmanifest","sw.js","icons/**","electron/**","package.json"],"directories":{"buildResources":"build","output":"dist"},"mac":{"category":"public.app-category.productivity","target":["dmg","zip"]},"win":{"target":["nsis"]},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true}}}

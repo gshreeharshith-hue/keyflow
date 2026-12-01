@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules/
+dist/
+out/
+# note: build/ is NOT ignored; it holds the desktop app icon
+
+# OS / editor junk
+.DS_Store
+*.icloud
+.vscode/
+.idea/
+.claude/
+
+# secrets: never commit these
+.env
+.env.*
+*.p8
+*.pem
+*.key
+*service_role*
+supabase/.temp/
